@@ -1,0 +1,5 @@
+langchain-postgres
+langchain-core
+psycopg[binary]
+google-genai
+python-dotenv
